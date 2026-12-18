@@ -743,3 +743,10 @@
     </script>
 </body>
 </html>
+```
+
+<ElicitationsGroup message="Kalau ada kendala setelah commit ke GitHub:">
+  <Elicitation label="Halaman masih kosong" query="Saya sudah commit kode BursaNusantara ke index.html, tapi halamannya masih kosong atau tidak berubah. Apa yang harus dicek?"/>
+  <Elicitation label="Grafik tidak muncul" query="Halaman BursaNusantara sudah muncul, tapi grafik sahamnya tidak tampil. Bagaimana cara memperbaikinya?"/>
+  <Elicitation label="Tambah fitur riwayat" query="Dashboard BursaNusantara sudah jalan. Bisa tambahkan fitur riwayat transaksi beli dan jual di index.html?"/>
+</ElicitationsGroup>
